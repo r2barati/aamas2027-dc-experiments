@@ -27,7 +27,7 @@ python -m stock.run test --products 1     # one product (four problems), half a 
 python -m stock.run logs --products 1     # its bounds from logs, half a minute
 ```
 
-Without `--products`, `test` and `logs` run all 120 products, which takes hours.
+Without `--products`, `test` and `logs` run all 120 products, about half an hour each.
 
 **Seeds:** 1,000,000 (training), 500,000,000 (test), 760,000,000 (logs). Demand: `data/stock_models.json`; the first 20 products of a random order were used to build the experiment and are left out.
 

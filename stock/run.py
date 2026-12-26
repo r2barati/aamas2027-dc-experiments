@@ -1,8 +1,8 @@
 """Stock with a hidden demand regime: does headroom foretell what a trained selector gains?
 
 python -m stock.run report           reads results/exact.csv and results/from_logs.csv
-python -m stock.run test             trains and tests the selectors on all 480 problems again (hours)
-python -m stock.run logs             computes all bounds from logs alone again (hours)
+python -m stock.run test             trains and tests the selectors on all 480 problems again (half an hour)
+python -m stock.run logs             computes all bounds from logs alone again (half an hour)
 
 --products 1 runs only the first of the 120 products. Each product gives four problems, one for each
 combination of costs and report prices. All values are in percent of the return without reports.

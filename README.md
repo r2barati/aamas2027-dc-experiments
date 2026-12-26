@@ -51,7 +51,7 @@ pip install -r requirements.txt
 | `python predictions.py` | Prints the tables of `RESULTS.md` | 1 minute |
 | `python quick_check.py` | Runs a few problems of each study again and compares them with the saved results | 5 minutes |
 | `python -m stock.run report` | The full tables of one study. The same for `guarantee`, `tools`, `machine`, `exams`, `sales` and `shared_analyst` | seconds |
-| `python -m stock.run test` | Runs a whole study again (minutes to hours). `python -m stock.run --help` shows the choices | see each folder |
+| `python -m stock.run test` | Runs a whole study again (minutes to an hour). `python -m stock.run --help` shows the choices | see each folder |
 
 Runs use four processes; set `WORKERS=8` to use eight. New tables are written next to the old ones as `*_rerun.csv` and never replace them.
 

@@ -1,7 +1,7 @@
 """A machine that wears out unseen: does headroom foretell what a trained selector gains?
 
 python -m machine.run report         reads results/machine.csv
-python -m machine.run test           runs all 100 problems again (hours); --problems 1 runs the first
+python -m machine.run test           runs all 100 problems again (an hour); --problems 1 runs the first
 python -m machine.run check          compares the simulation with the exact solver (a minute)
 
 All values are in percent of what the machine would earn if it never wore out.

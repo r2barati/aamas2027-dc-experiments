@@ -25,7 +25,7 @@ python -m machine.run check               # simulation against exact solution, a
 python -m machine.run test --problems 1   # the first problem, a few minutes
 ```
 
-Without `--problems`, `test` runs all 100 problems, which takes hours.
+Without `--problems`, `test` runs all 100 problems, about an hour.
 
 **Seed:** 80,000,000.
 

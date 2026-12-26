@@ -4,6 +4,8 @@ Each study began with written predictions. The tables below give every predictio
 
 "Gain" is the return of the trained selector minus that of the best plan, on new episodes. "±" is 1.96 standard errors, and square brackets are 95% intervals. Points are percent of what seeing everything earns (tools), of the return without reports (stock, sales, shared analyst), or of what the machine would earn if it never wore out. In exams they are net right answers in 100 questions.
 
+**All studies were run again in full from the code in this repository.** The results were the same; only the selectors in `stock/`, which pay for their measured computing time, moved by less than 0.001 points.
+
 **In short.** Five predictions of the tests below were missed, and each taught something:
 
 - *Stock:* headroom ranked the gains at 0.88, not at 0.9 or more. More than half of these problems have almost no headroom, so their order is mostly chance.

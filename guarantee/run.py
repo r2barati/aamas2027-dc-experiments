@@ -1,7 +1,7 @@
 """Does the guaranteed ceiling ever fall below the best possible return V*?
 
 python -m guarantee.run report              reads results/two_tools.csv
-python -m guarantee.run test                runs all problems again (hours); --problems 2 runs the first two
+python -m guarantee.run test                runs all problems again (minutes); --problems 2 runs the first two
 python -m guarantee.run checks              numerical checks of the proof (minutes)
 """
 

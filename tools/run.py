@@ -1,7 +1,7 @@
 """Simulated tools: does headroom, bounded from logs alone, foretell what a trained selector gains?
 
 python -m tools.run report           reads results/tools.csv
-python -m tools.run test             runs all 100 problems again (hours); --problems 2 runs two of each size
+python -m tools.run test             runs all 100 problems again (minutes); --problems 2 runs two of each size
 
 Forecast and selector use the same 3,000 logged episodes. Gains are measured on 12,000 new ones.
 """
