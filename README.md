@@ -1,8 +1,25 @@
-# When is it worth learning to buy support?
+# When Should Autonomous Agents Pay for Additional Information and Computation?
 
-Code, logs and results behind the experiments of my AAMAS 2027 Doctoral Consortium paper.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.13](https://img.shields.io/badge/Python-3.13-blue.svg)](requirements.txt)
 
-**Reza Barati**
+Code, logs and results behind the experiments of my AAMAS 2027 Doctoral Consortium paper, *When is it worth learning to buy support?*
+
+**Reza Barati** — Toronto Metropolitan University · [Homepage](https://r2barati.github.io/) · [OpenReview submission](https://openreview.net/forum?id=kSpP6J6EX6)
+
+## Results at a glance
+
+How well headroom, known before training, ranked problems by the gain a trained agent then achieved (rank correlation, with 95% intervals where the paper reports them):
+
+| Study | Headroom used | Ranking |
+|---|---|---|
+| Stock control (480 problems, solved exactly) | exact | 0.88 [0.83, 0.92] |
+| Machine upkeep (100 problems) | exact | 0.93 |
+| Simulated tools (100 problems) | guaranteed from logs | 0.72 [0.56, 0.84] |
+| Simulated tools (100 problems) | fitted to logs | 0.85 [0.74, 0.92] |
+| Exam questions, five language models (300 problems) | fitted to logs | 0.39 [0.23, 0.54] |
+
+The guaranteed bound was never too low in 240 problems whose answer is known, and agents sharing one tool at the bound's prices reached 79% of the headroom. [`RESULTS.md`](RESULTS.md) gives every prediction made before these tests, the missed ones included, and `python audit.py` recomputes the paper's Table 1 and Section 4 from the result files.
 
 ## The question
 
@@ -90,6 +107,20 @@ Runs use four processes; set `WORKERS=8` to use eight. New tables are written ne
 ## Use of AI
 
 The code and experiments are Reza Barati's own. Claude (Anthropic) was used to assist with the analysis and some experiment design and testing, with all work completed, audited, tested, and verified by the author.
+
+## Citation
+
+If this work is useful to you, please cite the paper:
+
+```bibtex
+@inproceedings{barati2027when,
+  author    = {Reza Barati},
+  title     = {When Should Autonomous Agents Pay for Additional Information and Computation?},
+  booktitle = {Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027), Doctoral Consortium},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=kSpP6J6EX6}
+}
+```
 
 ## Licence
 
