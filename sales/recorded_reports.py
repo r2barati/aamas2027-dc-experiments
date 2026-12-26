@@ -27,13 +27,6 @@ from stock.model import (
 STRETCHES = (177, 197, 217, 237, 257)  # weeks recorded before each stretch of the test
 TRAINING = (137, 157, 177, 197, 217, 237)  # the same for the products that the selector learns from
 PRICES = (0.02, 0.04)
-FEATURES = (
-    "week, stock, belief, worth of report 1 and 2 in the model, belief x (1 - belief), "
-    "chance that report 1 says high in the low and high regime, the same for report 2, "
-    "switching rates up and down, average demand in the low and high regime, last sales, last four, "
-    "weeks since report 1 and 2, their last answers, how wrong they turned out, "
-    "recent errors of report 1 and 2, how often an error of report 1 and 2 followed an error, the plan"
-)
 
 
 @dataclass
@@ -181,7 +174,11 @@ class Agents:
         return (value[1:] - value[0]).T
 
     def features(self, t):
-        """See FEATURES. The worth is in percent of the return without reports."""
+        """What the selector knows, one row per copy. The worth is in percent of the return without reports.
+
+        constant: how often each report says "high" in the low and high regime; how often the regime
+                  changes; average demand in each regime
+        recent:   errors of each report in the last 8 weeks, and how often an error followed an error"""
         s, one = self.stretch, np.ones(len(self.stock))
         sold = np.r_[s.history, s.demand[:t]]
         return np.c_[

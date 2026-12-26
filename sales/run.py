@@ -2,7 +2,7 @@
 
 python -m sales.run report           reads the three tables in results/
 python -m sales.run simulated        1,584 products, simulated reports, again (minutes)
-python -m sales.run recorded         608 products, recorded reports: trains and tests again (about an hour)
+python -m sales.run recorded         608 products, recorded reports: trains and tests again (an hour)
 python -m sales.run first            the first forecast, which failed: 883 products (minutes)
 python -m sales.run stock-models     fits the products of stock/ again and compares data/stock_models.json
 

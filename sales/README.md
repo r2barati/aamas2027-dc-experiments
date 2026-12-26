@@ -26,7 +26,7 @@
 python -m sales.run report
 python -m sales.run simulated --products 20      # the rest needs the sales file: data/README.md
 python -m sales.run first --products 20
-python -m sales.run recorded                     # trains the forecaster and the selector again
+python -m sales.run recorded                     # trains the forecaster and the selector again, an hour
 python -m sales.run stock-models
 ```
 
