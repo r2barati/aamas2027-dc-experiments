@@ -1,0 +1,13 @@
+__pycache__/
+*.so
+.venv/
+
+# public data that is not ours to share (see data/README.md), and files made from it
+data/m5.npz
+data/sales_train_evaluation.csv
+data/forecast.npy
+
+# written by the entry points
+*_rerun.csv
+/figure.pdf
+/figure.png

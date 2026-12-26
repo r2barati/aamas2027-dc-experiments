@@ -1,0 +1,9 @@
+# Python 3.13 and a C compiler (gcc) are also needed.
+numpy==2.5.3
+scipy==1.18.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+
+# Only to ask the language models again (exams/ask_models.py):
+# pyarrow==27.0.0
+# llama-cpp-python==0.3.38
